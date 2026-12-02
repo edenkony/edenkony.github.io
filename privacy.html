@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sol - privacy policy</title>
 <style>body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;line-height:1.6;color:#222}</style></head>
 <body><h1>Sol privacy policy</h1>
-<p>Last updated: November 30, 2026</p>
+<p>Last updated: December 3, 2026</p>
 <p>Sol is a private assistant used only by the members of one household. Each user connects their own Google account and can disconnect at any time by sending "disconnect Gmail" to Sol, or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 <h2>What Sol accesses</h2>
 <ul><li>Gmail: read-only. Sol searches and reads messages to answer the user who connected the account. It cannot send, change or delete email, and nothing is ever removed from the user's mailbox.</li>
@@ -12,14 +12,19 @@
 <ul><li>Data is used only to answer the user who connected the account. One user's mail and calendar are never shown to another user.</li>
 <li>Data is not sold, shared with third parties, or used for advertising.</li>
 <li>Text needed to answer a request (for example parts of an email or an event) is sent to the Anthropic Claude API under Anthropic's commercial terms.</li>
-<li>Answers and summaries are delivered in a private Telegram chat. Telegram keeps that chat history until the user deletes it.</li>
+<li>Answers and summaries are delivered in a private WhatsApp or Telegram chat. Those apps keep the chat history until the user deletes it.</li>
 <li>Sol's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</li></ul>
+<h2>Voice messages</h2>
+<ul><li>Voice messages are transcribed by Groq (United States) on an account with Zero Data Retention: the audio and the transcript are not stored there and are not used for training.</li>
+<li>If Groq is unavailable or the daily quota is close, transcription runs on our own server only, and the audio does not leave it.</li>
+<li>The audio is kept in memory only for the time of transcription and is deleted right after, also on failure. It is never written to disk. Only the transcript is kept, as a normal chat message, plus usage counts without content.</li>
+<li>A voice message forwarded from another person is transcribed the same way and treated as untrusted content. Forwarding it shares that person's voice.</li></ul>
 <h2>What is stored, and for how long</h2>
 <p>Everything is stored on one private server controlled by the owner.</p>
 <ul><li>Email bodies and calendar events are not stored. They are fetched from Google for each request.</li>
 <li>Google access is kept as an encrypted refresh token until the user disconnects.</li>
 <li>Summaries and answers based on mail or calendar, and pending suggestions, are deleted automatically after 30 days. Nightly backups are kept for 14 days, so a copy may remain for up to about 46 days.</li>
-<li>Logs record the type of action and its cost, not the content of mail or events.</li></ul>
+<li>Logs record the type of action and its cost, not the content of mail, events or voice messages.</li></ul>
 <h2>Deletion</h2>
 <p>A user can ask for all of their data to be deleted at any time by writing to eden2kony@gmail.com.</p>
 </body></html>
